@@ -89,6 +89,7 @@
     cursor: pointer;
     transition: background 0.15s;
   }
+  .nav .print-btn { width: auto; border-radius: 6px; padding: 0 16px; font-size: 12px; background: var(--gold); }
   .print-btn:hover { background: #96773d; }
   .print-title { display: none; }
   .nav select {
@@ -300,14 +301,14 @@
     "2026-10-17": ["7:00 am – Männer-Gebetsfrühstück"],
     "2026-10-23": ["Keine Jugendstunde"],
     "2026-10-27": ["9:00 am – Frauenstunde"],
-    "2026-10-18": ["10:00 am – Hauptgottesdienst und Sonntagsschule", "Worship-Team – besonderer Gesang", "3:30 pm – Männer- und Jungsabend: Gimnasio der Gemeinde Gottes Campo 101, Film 'The Forge / La Forja' – danach Abendessen & Gemeinschaft. Alle Männer und Jungen ab dem Jugendalter sind eingeladen"],
+    "2026-10-18": ["10:00 am – Hauptgottesdienst und Sonntagsschule", "3:30 pm – Männer- und Jungsabend: Gimnasio der Gemeinde Gottes Campo 101, Film 'The Forge / La Forja' – danach Abendessen & Gemeinschaft. Alle Männer und Jungen ab dem Jugendalter sind eingeladen"],
     "2026-11-01": ["10:00 am – Hauptgottesdienst und Sonntagsschule"],
     "2026-11-06": ["Keine Jugendstunde"],
     "2026-11-15": ["10:00 am – Hauptgottesdienst und Sonntagsschule", "5:00 pm – Gemeinschaftsabend in den Häusern: jeder bringt Essen mit, der Hausbesitzer sorgt für die Getränke"],
     "2026-11-08": ["10:00 am – Erntedankfest, mit gemeinsamem Mittagessen", "Keine Sonntagschule"],
     "2026-11-20": ["Keine Jugendstunde"],
     "2026-12-04": [],
-    "2026-12-11": [],
+    "2026-12-11": ["6:00 pm – Jugend Weihnachtsabend. Ort wird per WhatsApp bekannt gegeben"],
     "2026-12-18": [],
     "2026-11-21": ["7:00 am – Männer-Gebetsfrühstück"],
     "2026-11-22": ["10:00 am – Verordnung: Abendmahl", "Keine Sonntagschule"],
@@ -424,7 +425,6 @@
         result.push("5:00 pm – Mini-Jugend");
       }
       if (occurrence === 3) {
-        result.push("Worship-Team – besonderer Gesang");
         if (isGemeinschaftsabendMonth(year, month)) {
           const ort = gemeinschaftsabendOrt(year, month);
           const detalle = ort === "im Gym"
@@ -459,6 +459,7 @@
     { start: "2026-11-21", title: "Männer-Gebetsfrühstück", desc: "7:00 am" },
     { start: "2026-11-22", title: "Verordnung: Abendmahl", desc: "10:00 am – Keine Sonntagschule" },
     { start: "2026-11-24", title: "Frauenstunde", desc: "9:00 am" },
+    { start: "2026-12-11", title: "Jugend Weihnachtsabend", desc: "6:00 pm – Ort wird per WhatsApp bekannt gegeben" },
     { start: "2026-12-13", title: "Singabend", desc: "5:00 pm in der Kirche, nach dem Abendbrot im Gym" },
     { start: "2026-12-17", title: "Weihnachtsprogramm der Schule", desc: "" },
     { start: "2026-12-19", title: "Kein Männer-Gebetsfrühstück", desc: "" },
